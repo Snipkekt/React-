@@ -30,7 +30,7 @@ import TimeoutChallenge from './TimeoutChallenge'
 import RouterLesson from './RouterLesson'
 import RouterChallenge from './RouterChallenge'
 import RouterPractice from './RouterPractice'
-import DungeonRouter from './DungeonRouter'
+import DungeonCrawler from './DungeonCrawler'
 
 //if there is an import after this just wanna lyk i added it my self and wrote this too
 
@@ -168,7 +168,7 @@ function Home() {
                         {tab === "router" && <RouterLesson />}
                         {tab === "router-challenge" && <RouterChallenge />}
                         {tab === "router-practice" && <RouterPractice />}
-                        {tab === "dungeon" && <DungeonRouter />}
+                        {tab === "dungeon" && <DungeonCrawler />}
                     </div>
                 )}
             </main>

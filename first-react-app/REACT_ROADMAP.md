@@ -82,20 +82,11 @@ A complete curriculum tracker showing your real-time progress across Front-End a
   * Setting up `<Routes>`, `<Route>`, `<Link>`, and `<NavLink>`
   * URL params (`useParams`) and navigation (`useNavigate`)
 
----
-
-## 🎨 Bonus Power Unit: Tailwind CSS Mastery *(Standalone — Doesn't Block Main Progress)*
-* ⏱️ **Estimated Time to Learn:** **~2.5 to 3.5 Hours** (1 to 2 coding sessions)
-* [ ] **Tailwind Setup & Utility Classes** (Paddings `p-4`, Margins `m-2`, Flexbox `flex justify-between`)
-* [ ] **Responsive Breakpoints** (`sm:`, `md:`, `lg:`)
-* [ ] **Hover, Focus & Transitions** (`hover:bg-blue-600 transition-all duration-300`)
-* [ ] **Dark Mode & Styling Components rapidly**
-
----
-
-## 🏗️ Phase 7: React Grand Finale *(Upcoming)*
-* [ ] **Lesson 8: The React Capstone Project**
+## 🏗️ Phase 7: React Grand Finale *(Current Unit 🎬)*
+* [ ] **Lesson 8: The React Capstone Project (Movie Streaming & Watchlist Web App)**
   * Full portfolio-grade multi-page web app integrating all front-end skills.
+  * Real Movie API data fetching (TMDB/OMDb posters, ratings, synopsis).
+  * Interactive Watchlist UI, Search bar, and responsive layout.
 
 ---
 
@@ -116,3 +107,8 @@ A complete curriculum tracker showing your real-time progress across Front-End a
 * [ ] **Lesson 12: Authentication, Security & Production Deployment**
   * User sign-up / login with JWT (JSON Web Tokens) & password hashing
   * Deploying frontend to Vercel/Netlify and backend to Render/Railway
+
+---
+
+# 🎨 Post-Project Bonus Units (After Final Submission)
+* [ ] **Tailwind CSS Rapid Styling** (Utility classes, breakpoints, fast prototyping)
